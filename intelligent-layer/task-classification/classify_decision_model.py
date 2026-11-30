@@ -28,7 +28,7 @@ CLASSIFICATION_OPTIONS = {
     "sensory_physical_channels": {
         "Visual",
         "Auditory",
-        "Visual&Auditory",
+        "Visual_&_Auditory",
         "Verbal",
         "Manual",
         "Passive/Background",
