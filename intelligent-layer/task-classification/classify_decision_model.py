@@ -80,7 +80,7 @@ def _build_payload(task_text: str) -> dict[str, Any]:
                 "criteria": {
                     "Visual": "reading, watching, inspecting",
                     "Auditory": "listening, calls, voice notes",
-                    "Visual & Auditory": (
+                    "Visual_&_Auditory": (
                         "both visual and auditory channels required"
                     ),
                     "Verbal": "speaking, explaining, writing text",
